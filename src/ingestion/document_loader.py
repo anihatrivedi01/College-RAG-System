@@ -1,7 +1,8 @@
+import io
+
 import pymupdf
 import pytesseract
 from PIL import Image, ImageOps
-import io
 
 
 def preprocess_for_ocr(image):
@@ -19,8 +20,9 @@ def extract_text_from_pdf(pdf_path):
     for page_number, page in enumerate(doc):
 
         text = page.get_text().strip()
+        used_ocr = len(text) <= 50          # no usable text layer, so the page is a scan
 
-        if len(text) > 50:
+        if not used_ocr:
             page_text = text
 
         else:
@@ -42,7 +44,8 @@ def extract_text_from_pdf(pdf_path):
         if page_text:
             pages.append({
                 "text": page_text,
-                "page": page_number + 1
+                "page": page_number + 1,
+                "ocr": used_ocr             # chunker.py uses this to choose the cleaning rules
             })
 
     doc.close()

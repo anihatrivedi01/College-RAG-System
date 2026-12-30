@@ -10,7 +10,7 @@
       "criteria_for_passing_exams.pdf p1 #1",
       "conduct_and_evaluation_of_examinations.pdf p8 #17"
     ],
-    "answer": "A student will be promoted to the next academic year only if such student has obtained at least:\n\na) 50% (accurate up to two decimal digits) of the total credits of the ensuing academic year from which the promotion to the next academic year is being sought, and\n\nb) 90% (accurate up to two decimal digits and rounding off thereafter to full digits) of the total credits of the previous year excluding the credits of the ensuing academic year from which the promotion to the next academic year is being sought.\n\nSources:\n- conduct_and_evaluation_of_examinations.pdf, page 7\n- criteria_for_passing_exams.pdf, page 1"
+    "answer": "A student will be promoted to the next academic year only if such student has obtained at least:\na) 50%, (accurate upto two decimal digits) of the total credits of the ensuing academic year from which the promotion to next academic year is being sought, and\nb) 90%, (accurate upto two decimal digits & rounding of thereafter to full digits) of the total credits of the previous year excluding the credits of the ensuing academic year from which the promotion to next academic year is being sought.\n\nSource: conduct_and_evaluation_of_examinations.pdf, page: 7 (also found in criteria_for_passing_exams.pdf, page: 1)"
   },
   {
     "id": 2,
@@ -23,7 +23,7 @@
       "regulation_for_unfair_means.pdf p5-8 #table_unfair_means_table_2_0",
       "regulation_for_unfair_means.pdf p5-8 #table_unfair_means_table_1_0"
     ],
-    "answer": "Based on the provided documents, the punishment for a candidate found in possession of a mobile phone depends on whether they used the material:\n\n- Case 1: If the candidate is found in possession of a mobile phone (along with papers, books, notes, or written notes on question paper, clothes, body, table, desk, ruler, or instruments, which could be helpful in answering the paper) but has not attempted to take any assistance herself or give assistance to any other candidate from such material, the punishment is the cancellation of the entire examination.\nSource: regulation_for_unfair_means.pdf, page 5-8\n\n- Case 2: If the candidate is found in possession of a mobile phone (along with papers, books, notes, or written notes on question paper, clothes, body, table, desk, foot rule, or instruments, which could be helpful in answering the paper) and has made actual use of the material herself or given assistance thereof to any other candidate during the examination, the punishment is the cancellation of the entire examination taken by the candidate during the year and further debarring him from appearing at any examination of the university within a span of one year (12 months).\nSource: regulation_for_unfair_means.pdf, page 5-8"
+    "answer": "Based on the provided documents, the punishment depends on whether the candidate made use of the mobile phone:\n\n1. Case 1: If the candidate was found in possession of a mobile phone (along with papers, books, notes, or written notes on question paper, clothes, body, table, desk, foot rule, or instruments helpful in answering the paper) and has made actual use of the material herself or given assistance thereof to any other candidate during the examination, the punishment is the cancellation of the entire examination taken by the candidate during the year, and the candidate is further debarred from appearing at any examination of the University within a span of one year (12 months).\n\n2. Case 2: If the candidate was found in possession of a mobile phone (along with papers, books, notes, or written notes on question paper, clothes, body, table, desk, ruler, or instruments helpful in answering the paper) but has not attempted to take any assistance herself or give assistance to any other candidate from such material, the punishment is the cancellation of the entire examination.\n\nSource: regulation_for_unfair_means.pdf, Page: 5-8"
   },
   {
     "id": 3,
@@ -49,7 +49,7 @@
       "research_and_development_guidelines_igdtuw.pdf p5 #9",
       "research_and_development_guidelines_igdtuw.pdf p15 #34"
     ],
-    "answer": "The financial assistance available for full-time Ph.D. scholars who are not receiving any financial support (such as a JRF scholarship/stipend) from any source is an amount of Rs. 10,000/- per month. This assistance is awarded to Full-Time Research Scholars registered in various branches in IGDTUW for a maximum duration of five years from the date of admission or till the completion of the Ph.D., whichever is earlier, subject to the fulfilment of eligibility criteria and terms and conditions. \n\nAs a condition, full-time Ph.D. research scholars receiving this monthly stipend must also assist in academic/administrative work in their respective department for 4-6 hours per week in addition to their research work.\n\nSource: research_and_development_guidelines_igdtuw.pdf, Page: 15"
+    "answer": "The financial assistance available for full-time Ph.D. scholars is an amount of Rs. 10,000/- per month, which is awarded to Full-Time Research Scholars registered in various branches in IGDTUW who are not in receipt of any financial support (i.e., JRF Scholarship/Stipend, etc.) from any source. \n\nThe conditions, limits, and terms associated with this assistance are:\n1. The maximum duration of the financial assistance is five years from the date of admission or till the completion of Ph.D., whichever is earlier, subject to the fulfillment of eligibility criteria and terms and conditions.\n2. Full-time Ph.D. Research Scholars getting the monthly stipend must also assist in academic/administrative work in their respective department for 4-6 hours per week in addition to their research work.\n\nSource: research_and_development_guidelines_igdtuw.pdf, Page: 15"
   },
   {
     "id": 5,
@@ -62,7 +62,7 @@
       "scribe_writer_guidelines_disabled_students.pdf p1 #0",
       "conduct_and_evaluation_of_examinations.pdf p3 #5"
     ],
-    "answer": "One hour extra time over and above the prescribed time for a paper of 3 (three) hours duration is given. In case where the duration of the examination is less than 3 hours, the extra time will be 1/3 of the total duration of the examination.\n\nSource: scribe_writer_guidelines_disabled_students.pdf, Page: 1"
+    "answer": "One hour extra time over and above the prescribed time for a paper of 03 (three) hours duration be given. In case, where the duration of the examination is less than 03 hours the extra time will be 1/3 of the total duration of the examination.\n\nSource: scribe_writer_guidelines_disabled_students.pdf, page: 1"
   },
   {
     "id": 6,
@@ -75,7 +75,7 @@
       "conduct_and_evaluation_of_examinations.pdf p6 #12",
       "conduct_and_evaluation_of_examinations.pdf p10 #25"
     ],
-    "answer": "The Centre Superintendent will make extra arrangements at the examination centre by Scribe/Writer, along with one extra/separate invigilator in a separate room.\n\nSource: scribe_writer_guidelines_disabled_students.pdf, Page: 1"
+    "answer": "The Centre Superintendent will make extra arrangements at the examination centre by Scribe/Writer, along with one extra/separate invigilator in a separate room.\n\nSource: scribe_writer_guidelines_disabled_students.pdf, page 1"
   },
   {
     "id": 7,
@@ -88,7 +88,7 @@
       "conduct_and_evaluation_of_examinations.pdf p8 #18",
       "conduct_and_evaluation_of_examinations.pdf p4 #6"
     ],
-    "answer": "Yes, there are relaxations in the minimum attendance criteria under certain circumstances, which are as follows:\n\n- The Dean of Faculty, Dean (Academic Affairs), or Head of the Department may condone an attendance shortage of up to 10% for an individual student for reasons to be recorded in writing.\n- Under exceptional circumstances, the Vice-Chancellor may further relax the minimum attendance up to 5%.\n- To be considered for this relaxation, the student must produce documents showing that they were busy in authorized activities or suffering from any disease or disorder. The student must submit these documents within seven days of resuming their studies; documents submitted thereafter shall not be considered. \n- Under no circumstances shall any relaxation in attendance beyond these provisions be allowed in any case, and a student who has an aggregate attendance of less than 60% in a semester shall under no circumstances be allowed to appear in the end-term examinations.\n\nSource: conduct_and_evaluation_of_examinations.pdf, page: 3"
+    "answer": "Yes, the relaxations in minimum attendance criteria are as follows:\n\n- The Dean of Faculty, Dean (Academic Affairs), or Head of the Department may condone attendance shortage up to 10% for an individual student for reasons to be recorded in writing.\n- Under exceptional circumstances, the Vice-Chancellor may further relax the minimum attendance up to 5%.\n- Under no circumstances shall a student who has an aggregate attendance of less than 60% in a semester be allowed to appear in the end-term examinations.\n- No relaxation in attendance beyond clause 7(1) shall be allowed in any case.\n- The relaxation provided in clause 7(1) may be considered by the Dean of Faculty, Dean (Academic Affairs), or Head of Department on the production of documents showing that the student was busy in authorized activities or suffering from any disease or disorder, provided that the student submits the documents within seven days of resuming studies (documents submitted thereafter shall not be considered).\n\nSource: conduct_and_evaluation_of_examinations.pdf, Page: 3"
   },
   {
     "id": 8,
@@ -101,7 +101,7 @@
       "conduct_and_evaluation_of_examinations.pdf p9 #23",
       "conduct_and_evaluation_of_examinations.pdf p9 #22"
     ],
-    "answer": "The formula for calculating the Cumulative Performance Index (CPI) is:\nCPI = (sum of Cn x Mn) divided by (sum of Cn), where the sums are taken only over the courses that the student has passed with not less than 50% marks and for which credits are earned. Cn is the number of credits earned for course n in any semester. Mn is the marks obtained by the student in course n. N is the total number of courses over which the performance is being measured, and n runs from 1 to N. All courses have maximum marks of 100 irrespective of the number of credits assigned to the course. Courses in which the student appeared but secured less than 50% marks are not counted; they are treated as Audit Courses and shown that way in the final mark sheet.\n\nSource: conduct_and_evaluation_of_examinations.pdf, page 9"
+    "answer": "The formula for calculating the Cumulative Performance Index (CPI) is: CPI = (sum of Cn x Mn) divided by (sum of Cn), where the sums are taken only over the courses that the student has passed with not less than 50% marks and for which credits are earned. Cn is the number of credits earned for course n in any semester. Mn is the marks obtained by the student in course n. N is the total number of courses over which the performance is being measured, and n runs from 1 to N. All courses have maximum marks of 100 irrespective of the number of credits assigned to the course. Courses in which the student appeared but secured less than 50% marks are not counted; they are treated as Audit Courses and shown that way in the final mark sheet.\n\nSource: conduct_and_evaluation_of_examinations.pdf, page 9"
   },
   {
     "id": 9,
@@ -114,7 +114,7 @@
       "regulation_for_unfair_means.pdf p5 #11",
       "regulation_for_unfair_means.pdf p5-8 #table_unfair_means_table_4_1"
     ],
-    "answer": "The punishment for a candidate who has impersonated at the examination is the cancellation of the entire Examination taken by the candidate and further debarring him at any Examination of the Board during the span of three years (36 months). \n\nAdditionally, the impersonator so impersonating (if a student of any course or candidate for any examination) shall also be liable to the same punishment.\n\nSource: regulation_for_unfair_means.pdf, Page: 5-8"
+    "answer": "The punishment for a candidate who has impersonated at the examination is the cancellation of the entire Examination taken by the candidate and further debarring him at any Examination of the Board during the span of three years (36 months). \n\nAn impersonator who is a student of any course or candidate for any examination shall also be liable to the same punishment.\n\nSource: regulation_for_unfair_means.pdf, Page: 5-8"
   },
   {
     "id": 10,
@@ -128,7 +128,7 @@
       "conduct_and_evaluation_of_examinations.pdf p7 #15",
       "research_and_development_guidelines_igdtuw.pdf p15 #32"
     ],
-    "answer": "Yes, you can get your conference registration fee reimbursed, subject to the following conditions, limits, and exceptions:\n\n1) A student will be provided reimbursement of only the registration fee for Web of Science/Scopus indexed National or International conferences in the areas of Sciences, Engineering & Technology and Architecture.\n2) The maximum reimbursable amount will be Rs. 10,000/- per Conference for Scopus/Web of Science indexed National or International Conferences.\n3) Reimbursement of the registration fee will be provided to only one of the student authors, who would be presenting the paper in the conference. \n4) This applies to UG, PG, and PhD students of IGDTUW.\n\nSource: research_and_development_guidelines_igdtuw.pdf, page 14"
+    "answer": "Yes, you can get your conference registration fee reimbursed, provided you are a UG, PG, or PhD student of IGDTUW presenting a research paper in a National or International conference in the areas of Sciences, Engineering & Technology, and Architecture. \n\nThe conditions, limits, and exceptions are as follows:\n1. Reimbursement is provided for only the registration fee for Web of Science or Scopus indexed National or International conferences.\n2. The maximum reimbursable amount is Rs. 10,000/- per conference for Scopus or Web of Science indexed National or International conferences.\n3. Reimbursement of the registration fee will be provided to only one of the student authors, specifically the one who presents the paper at the conference.\n\nSource: research_and_development_guidelines_igdtuw.pdf, page 14"
   },
   {
     "id": 11,

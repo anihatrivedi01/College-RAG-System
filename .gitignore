@@ -1,6 +1,7 @@
 # Virtual environments
 venv/
 .venv/
+venv_test/
 
 # Environment variables
 .env
@@ -17,3 +18,5 @@ chroma_db/
 
 # Data
 data/raw/
+data/cache/
+data/test/test_copy_unfair.pdf

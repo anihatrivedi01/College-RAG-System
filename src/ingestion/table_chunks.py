@@ -7,9 +7,8 @@ from src.ingestion.table_jobs import TABLE_JOBS
 
 def fix_spacing(text):
     text = re.sub(r"(?<=[a-z])\(", " (", text)        # year(12 -> year (12
-    text = re.sub(r"(?<=\d)(?=[A-Za-z])", " ", text)   # 12months -> 12 months
+    text = re.sub(r"(?<=\d)(?!(?:st|nd|rd|th)\b)(?=[A-Za-z])", " ", text)   # 12months -> 12 months, but 15th stays 15th
     return text
-
 
 def row_to_text(title, row, lead):
     # fields listed in "lead" come first, so they fall inside the part of the

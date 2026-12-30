@@ -83,3 +83,8 @@ corrected after the first run because it asked for more than the question did.
   extra Gemini call (free-tier rate limits).
 - Page labels are PDF page indices, not printed page numbers; table chunks cite a page range.
 - Chunk size not tuned.
+- Scanned-table detection: tried (1) pixel-density line counting and (2) a pretrained YOLOv8 table
+  detector (foduucom/table-detection-and-extraction). The line counter measured text density, not
+  lines. The YOLO model found ordinance pages 4-5 and unfair means page 5, but missed pages 6-8
+  of the punishment table at any confidence (even 0.05), so a detector-based filter would silently
+  drop real tables. Chosen approach: send scanned pages to Gemini in groups and let it decide.

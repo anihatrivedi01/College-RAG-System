@@ -6,7 +6,7 @@ from google.genai import errors
 
 from src.retrieval.retriever import retrieve_documents
 from src.generation.context_builder import build_context
-from src.generation.llm import generate_answer
+from src.generation.llm import generate_answer,is_decline
 from src.retrieval.retriever import retrieve_for_question
 
 questions_file = sys.argv[1] if len(sys.argv) > 1 else "data/eval/questions.json"
@@ -54,7 +54,7 @@ for q in questions:
 
     no_answer_ok = None
     if q["expected"] == "NOT IN DOCUMENTS":
-        no_answer_ok = "could not find" in answer.lower()
+        no_answer_ok = is_decline(answer)
 
     results.append({
         "id": q["id"],

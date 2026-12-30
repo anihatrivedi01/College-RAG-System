@@ -6,7 +6,7 @@ SKIP_CHUNKS = {
     "regulation_for_unfair_means.pdf": range(13, 22),   # chunk ids 13 to 21
 }
 
-def clean_page_text(text):
+def clean_page_text(text,ocr=True):
 
     # Remove recurring Academic Council header
     text = re.sub(
@@ -30,23 +30,22 @@ def clean_page_text(text):
         "",
         text
     )
-    
-    # Remove lines containing only page numbers
-    text = re.sub(
-        r"^\s*\d{2,3}\s*$",
-        "",
-        text,
-        flags=re.MULTILINE
-    )
-
-    # Remove obvious 1–2 character OCR junk lines
-    text = re.sub(
-        r"^\s*\S{1,2}\s*$",
-        "",
-        text,
-        flags=re.MULTILINE
-    )
-
+    if ocr:
+        # Remove lines containing only page numbers
+        text = re.sub(
+            r"^\s*\d{2,3}\s*$",
+            "",
+            text,
+            flags=re.MULTILINE
+        )
+        
+        # Remove obvious 1–2 character OCR junk lines
+        text = re.sub(
+            r"^\s*\S{1,2}\s*$",
+            "",
+            text,
+            flags=re.MULTILINE
+        )
     # Remove whitespace-only lines
     text = re.sub(
         r"(?m)^[ \t]+$",
@@ -63,7 +62,7 @@ def clean_page_text(text):
 
     return text.strip()
 
-def chunk_text(pages, source):
+def chunk_text(pages, source, skip_pages=()):
 
     
     splitter = RecursiveCharacterTextSplitter(
@@ -77,10 +76,13 @@ def chunk_text(pages, source):
 
     for page in pages:
 
+        if page["page"] in skip_pages:          # raw OCR text replaced by extracted table chunks
+            continue
+
         if "TABLE OF CONTENTS" in page["text"].upper():
             continue
         
-        cleaned = clean_page_text(page["text"])
+        cleaned = clean_page_text(page["text"], ocr=page.get("ocr", True))
 
         page_chunks = splitter.split_text(cleaned)
 
@@ -105,5 +107,3 @@ def chunk_text(pages, source):
     skip = SKIP_CHUNKS.get(source, ())
     return [c for c in all_chunks if c["metadata"]["chunk_id"] not in skip]
             
-        
-    return all_chunks

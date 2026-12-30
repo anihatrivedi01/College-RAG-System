@@ -3,60 +3,70 @@
     "id": 1,
     "question": "What are the criteria for promotion to the next academic year?",
     "expected": "At least 50% of the total credits of the ensuing academic year and 90% of the total credits of the previous year, excluding the credits of the ensuing year",
+    "must_contain": ["promoted to the next academic year", "90%"],
     "source": ["conduct_and_evaluation_of_examinations.pdf", "criteria_for_passing_exams.pdf"]
   },
   {
     "id": 2,
     "question": "What is the punishment for carrying a mobile phone into the exam?",
     "expected": "Possession only: cancellation of the entire examination. If the phone was used or help was given: cancellation of the entire examination taken during the year plus debarment for 12 months",
+    "must_contain": ["has not attempted to take any assistance", "actual use of material"],
     "source": "regulation_for_unfair_means.pdf"
   },
   {
     "id": 3,
     "question": "What is the weightage of the end-term examination for theory courses?",
     "expected": "60% for the end-term examination (the remaining 40% is continuous evaluation by the teacher)",
+    "must_contain": ["theory courses. weightage for end term examination: 60%"],
     "source": "conduct_and_evaluation_of_examinations.pdf"
   },
   {
     "id": 4,
     "question": "What financial assistance is available for full-time Ph.D. scholars?",
     "expected": "Rs 10,000 per month for full-time scholars with no other financial support, for up to five years or until the Ph.D. is completed",
+    "must_contain": ["10,000", "five years"],
     "source": "research_and_development_guidelines_igdtuw.pdf"
   },
   {
     "id": 5,
     "question": "How much extra time is given to a disabled student with a scribe?",
     "expected": "One hour extra for a 3-hour paper; 1/3rd of the total duration for papers shorter than 3 hours",
+    "must_contain": ["one hour extra time"],
     "source": "scribe_writer_guidelines_disabled_students.pdf"
   },
   {
     "id": 6,
     "question": "What extra arrangements will be made for disabled students in the exam?",
     "expected": "The Centre Superintendent will make extra arrangements at examination at examination centre by Scribe/Writer,one extra/separate invigilator in a separate room.",
+    "must_contain": ["separate invigilator"],
     "source": "scribe_writer_guidelines_disabled_students.pdf"
   },
   {
     "id": 7,
     "question": "Are there any relaxations in minimum attendance criteria under special circumstances?",
     "expected": "The Dean/HOD can condone shortage up to 10%, and under exceptional circumstances the Vice-Chancellor can relax it by up to a further 5%",
+    "must_contain": ["exceptional circumstances"],
     "source": "conduct_and_evaluation_of_examinations.pdf"
   },
   {
     "id": 8,
     "question": "What is the formula for calculating Cummulative Performance Index?",
     "expected": "CPI = sum of (credits × marks) divided by sum of credits, over the courses passed with at least 50%",
+    "must_contain": ["not less than 50% marks"],
     "source": "conduct_and_evaluation_of_examinations.pdf"
   },
   {
     "id": 9,
     "question": "What is the punishment for impersonation in the exams?",
     "expected": "Cancellation of the entire examination taken by the candidate and further debarring him at any examination of the board during the span of three years(36 months).",
+    "must_contain": ["impersonated at the examination", "36 months"],
     "source": "regulation_for_unfair_means.pdf"
   },
   {
     "id": 10,
     "question": "Can I get my conference registration fee reimbursed, and what is the maximum amount?",
     "expected": "Reimbursement of the registration fee only, for Web of Science/Scopus indexed conferences, up to Rs 10,000 per conference, for one student author who presents the paper.",
+    "must_contain": ["registration fee", "10,000"],
     "source": "research_and_development_guidelines_igdtuw.pdf"
   },
   {

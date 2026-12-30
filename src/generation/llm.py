@@ -52,3 +52,8 @@ Question:
     )
 
     return response.text
+
+def is_decline(answer):
+    """True only when the whole answer is the decline sentence."""
+    text = " ".join(answer.lower().split()).strip(' ".')
+    return text == "i could not find this information in the provided college documents"

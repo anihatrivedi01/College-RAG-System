@@ -17,8 +17,10 @@ def avg_cell_words(data_rows):
 
 def looks_like_page_numbers(values):
     values = [v for v in values if v]
-    return bool(values) and all(re.fullmatch(r"\d+(\s*-\s*\d+)?", v) for v in values)
-
+    if not values or not all(re.fullmatch(r"\d+(\s*-\s*\d+)?", v) for v in values):
+        return False
+    starts = [int(re.match(r"\d+", v).group()) for v in values]
+    return starts == sorted(starts) and len(set(starts)) > 1
 
 def header_is_plausible(header):
     cells = [h for h in header if h]
